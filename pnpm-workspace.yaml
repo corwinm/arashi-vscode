@@ -10,6 +10,8 @@ overrides:
   'rc-config-loader>js-yaml': 4.3.2
   'typed-rest-client>qs': 6.16.1
   'ovsx>follow-redirects': 1.16.2
+  '@vscode/vsce>glob': 14.0.6
+  '@vscode/vsce>minimatch': 11.0.10
 
 allowBuilds:
   '@vscode/vsce-sign': false
