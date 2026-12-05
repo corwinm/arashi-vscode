@@ -2,6 +2,7 @@ packages:
   - '.'
 
 overrides:
+  'execa>cross-spawn': 7.1.0
   '@textlint/linter-formatter>js-yaml': 4.3.2
   'ajv>fast-uri': 3.1.9
   'cosmiconfig>js-yaml': 4.3.2
